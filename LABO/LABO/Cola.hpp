@@ -1,0 +1,25 @@
+#ifndef COLA_HPP
+#define COLA_HPP
+
+#include "NodoCola.hpp"
+
+class Cola
+{
+public:
+    Cola();
+    ~Cola();
+
+    void insertar(Aficionado* v);
+    Aficionado* eliminar();
+    Aficionado* verPrimero();
+    bool estaVacia();
+    void mostrar();
+    int getLongitud();
+
+private:
+    pnodoCola primero;
+    pnodoCola ultimo;
+    int longitud;
+};
+
+#endif
